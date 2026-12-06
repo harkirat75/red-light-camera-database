@@ -1,6 +1,6 @@
 camera_id,city,camera_name,latitude,longitude,county,road,cross_street,direction,camera_type,source,active_for_alerts,notes
 1,Tracy,Tracy Blvd & 11th Street,37.739661,-121.436405,San Joaquin,Tracy Blvd,11th Street,,Red-light camera,Google Maps coordinate supplied by user / Tracy PD,True,Confirmed operational by Tracy PD (exact intersection center)
-2,Tracy,Corral Hollow Rd & 11th Street,37.739324,-121.453122,San Joaquin,Corral Hollow Rd,11th Street,,Red-light camera,Tracy Police Department Red-Light Camera Program,True,Operational; aligned to 11th St & Corral Hollow Rd centerline
+2,Tracy,south Corral Hollow Rd & 11th Street,37.739324,-121.453122,San Joaquin,Corral Hollow Rd,11th Street,,Red-light camera,Tracy Police Department Red-Light Camera Program,True,Operational; aligned to 11th St & Corral Hollow Rd centerline
 3,Tracy,International Pkwy & W Schulte Rd,37.722243,-121.531729,San Joaquin,International Pkwy,W Schulte Rd,,Red-light camera,Tracy Police Department Red-Light Camera Program,True,Operational; intersection centerline
 4,Tracy,Tracy Blvd & Clover Rd,37.761403,-121.435053,San Joaquin,Tracy Blvd,Clover Rd,,Red-light camera,Tracy Police Department Red-Light Camera Program,True,Operational; aligned to Tracy Blvd centerline
 5,Tracy,Valpico Rd & Tracy Blvd,37.710592,-121.434623,San Joaquin,Tracy Blvd,Valpico Rd,,Red-light camera,Tracy Police Department Red-Light Camera Program,True,Operational; aligned to Tracy Blvd centerline
