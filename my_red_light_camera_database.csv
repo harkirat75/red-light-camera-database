@@ -20,3 +20,9 @@ camera_id,city,camera_name,latitude,longitude,county,road,cross_street,direction
 20,Modesto,McHenry Ave & Standiford Ave,37.689095,-120.994309,Stanislaus,McHenry Ave,Standiford Ave,SB,Red-light camera,City of Modesto Red-Light Camera Safety Program,True,Selected for 10-camera rollout (Southbound)
 21,Modesto,9th St & G St,37.636864,-120.99782,Stanislaus,9th St,G St,NB,Red-light camera,City of Modesto Red-Light Camera Safety Program,True,Selected for 10-camera rollout (Northbound)
 22,Modesto,Yosemite Blvd & S Santa Rosa Ave,37.638239,-120.979989,Stanislaus,Yosemite Blvd,S Santa Rosa Ave,WB,Red-light camera,City of Modesto Red-Light Camera Safety Program,True,Selected for 10-camera rollout (Westbound)
+23	Mountain House 	Mountain House Pkwy & Grant Line Rd	37.757942	-121.531619	San Joaquin				Red-light camera	City of Mountain House	True
+24	Mountain House 	Mountain House Pkwy & Mustang Way	37.766982	-121.531672	San Joaquin				Red-light camera	City of Mountain House	True
+25	Mountain House 	Mountain House Pkwy & Byron Rd	37.782274	-121.530735	San Joaquin				Red-light camera	City of Mountain House	True
+26	Mountain House 	Grant Line Rd & Central Pkwy	37.756969	-121.547243	San Joaquin				Red-light camera	City of Mountain House	True
+27	Mountain House 	Central Pkwy & Mustang Way	37.766862	-121.547488	San Joaquin				Red-light camera	City of Mountain House	True
+28	Mountain House 	Byron Rd & Great Valley Pkwy	37.795113	-121.551225	San Joaquin				Red-light camera	City of Mountain House	True
